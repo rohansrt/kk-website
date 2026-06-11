@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 72" width="90" height="72">
+  <g fill="none" stroke="#1a1a2e" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.5">
+    <!-- First K: spine -->
+    <path d="M 11,7 C 10.6,22 11,46 11,65"/>
+    <!-- First K: upper arm -->
+    <path d="M 11,36 Q 20,23 34,7"/>
+    <!-- First K: lower arm -->
+    <path d="M 11,36 Q 23,51 34,65"/>
+    <!-- Second K: spine -->
+    <path d="M 52,7 C 51.6,22 52,46 52,65"/>
+    <!-- Second K: upper arm -->
+    <path d="M 52,36 Q 61,23 75,7"/>
+    <!-- Second K: lower arm -->
+    <path d="M 52,36 Q 64,51 75,65"/>
+  </g>
+</svg>

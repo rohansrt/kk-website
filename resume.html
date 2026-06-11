@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Khyati Kiyawat — Resume / CV</title>
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/styles.css"/>
+<style>
+  .cv-section{margin-bottom:40px}
+  .cv-section-heading{font-family:'DM Mono',monospace;font-size:9px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--navy);margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--navy);display:inline-block}
+  .cv-row{display:grid;grid-template-columns:160px 1fr;gap:16px;margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid var(--border)}
+  .cv-row:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+  .cv-date{font-family:'DM Mono',monospace;font-size:9px;color:var(--navy);letter-spacing:.08em;padding-top:2px;line-height:1.6}
+  .cv-content{}
+  .cv-title{font-size:14px;font-weight:500;color:var(--text);margin-bottom:2px}
+  .cv-org{font-size:12px;color:var(--muted);margin-bottom:4px}
+  .cv-detail{font-size:12px;color:var(--dim);line-height:1.6}
+  .cv-tag-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .cv-tag{font-family:'DM Mono',monospace;font-size:8px;letter-spacing:.1em;padding:2px 7px;border:1px solid rgba(44,74,110,.2);color:var(--navy);border-radius:2px}
+  .cv-body{max-width:860px}
+  @media(max-width:600px){.cv-row{grid-template-columns:1fr}.cv-date{color:var(--dim)}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-top">
+    <a class="nav-logo" href="index.html">
+      <img src="assets/images/kk-logo.svg" alt="KK"/>
+      <span class="nav-logo-text">Khyati Kiyawat</span>
+    </a>
+    <a class="nav-cta" href="contact.html">Contact/Connect ↗</a>
+  </div>
+  <div class="nav-tabs">
+    <a class="nav-tab" href="index.html">Home</a>
+    <a class="nav-tab" href="about.html">About Me</a>
+    <a class="nav-tab" href="publications.html">Publications</a>
+    <a class="nav-tab" href="blog.html">Blog</a>
+    <a class="nav-tab" href="contact.html">Contact</a>
+    <a class="nav-tab active" href="resume.html">Resume</a>
+  </div>
+</nav>
+
+<!-- ═══════════════ RESUME ═══════════════ -->
+<div class="page">
+  <div class="wrap">
+    <div class="section">
+      <p class="eyebrow">Curriculum Vitae</p>
+      <div class="resume-toolbar">
+        <div>
+          <div class="resume-meta-title">Khyati Kiyawat — CV</div>
+          <div class="resume-meta-sub">Ph.D. Student · Computer Architecture · University of Virginia</div>
+        </div>
+        <a href="https://khyatikiyawat.github.io/files/cv.pdf" download target="_blank" rel="noopener" class="btn btn-navy">Download PDF ↓</a>
+      </div>
+
+      <div class="cv-body">
+
+        <!-- Education -->
+        <div class="cv-section">
+          <div class="cv-section-heading">Education</div>
+          <div class="cv-row">
+            <div class="cv-date">Aug 2022 –<br/>May 2027 (exp.)</div>
+            <div class="cv-content">
+              <div class="cv-title">Ph.D., Computer Science (Computer Architecture)</div>
+              <div class="cv-org">University of Virginia · Advisor: Prof. Kevin Skadron</div>
+              <div class="cv-detail">GPA: 3.88/4.0 · UVA Engineering Distinguished Fellow · Research focus: PIM/PNM architectures for GenAI inference</div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">Jul 2016 – Jun 2020</div>
+            <div class="cv-content">
+              <div class="cv-title">B.Tech., Electronics &amp; Communication Engineering</div>
+              <div class="cv-org">IIT Roorkee</div>
+              <div class="cv-detail">GPA: 9.23/10 · Honda Y-E-S Award (2018, 2019) · RISC-V Challenge Semi-finalist</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience -->
+        <div class="cv-section">
+          <div class="cv-section-heading">Research &amp; Industry Experience</div>
+          <div class="cv-row">
+            <div class="cv-date">May 2026 –<br/>Aug 2026</div>
+            <div class="cv-content">
+              <div class="cv-title">Memory Solution Research Intern</div>
+              <div class="cv-org">Samsung Semiconductor</div>
+              <div class="cv-detail">Characterizing CXL-based memory performance and developing solutions for AI/ML workloads.</div>
+              <div class="cv-tag-row"><span class="cv-tag">CXL</span><span class="cv-tag">Memory Systems</span><span class="cv-tag">AI/ML</span></div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">May 2024 – Jan 2025</div>
+            <div class="cv-content">
+              <div class="cv-title">Processor Architecture Research Intern</div>
+              <div class="cv-org">Intel India</div>
+              <div class="cv-detail">Built a framework for tensor tracking in GenAI workloads on Xeon Processors. Developed tooling for workload characterization and architecture profiling.</div>
+              <div class="cv-tag-row"><span class="cv-tag">GenAI</span><span class="cv-tag">Xeon</span><span class="cv-tag">Workload Analysis</span></div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">Jul 2020 – Jul 2022</div>
+            <div class="cv-content">
+              <div class="cv-title">Front-end Design Verification Engineer</div>
+              <div class="cv-org">Texas Instruments India</div>
+              <div class="cv-detail">Verified SoC integration for C2000 MCUs. Created automation framework reducing manual verification effort by 80%. Led coverage closure and formal verification flows.</div>
+              <div class="cv-tag-row"><span class="cv-tag">SoC Verification</span><span class="cv-tag">SystemVerilog</span><span class="cv-tag">UVM</span></div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">Apr – Jul 2019</div>
+            <div class="cv-content">
+              <div class="cv-title">Front-end Design Verification Intern</div>
+              <div class="cv-org">Texas Instruments India</div>
+              <div class="cv-detail">Automated RTL generation for memory-mapped register IPs, reducing manual authoring time significantly.</div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">Dec 2019 – Feb 2020</div>
+            <div class="cv-content">
+              <div class="cv-title">Research Intern</div>
+              <div class="cv-org">Nagoya University, Japan · Prof. Tohru Ishihara</div>
+              <div class="cv-detail">Real-time minimum energy point tracking for processor energy optimization. Work published at ISVLSI 2020.</div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">Aug 2019 – Nov 2021</div>
+            <div class="cv-content">
+              <div class="cv-title">Research Intern</div>
+              <div class="cv-org">IIT Roorkee · VLSI Design Lab</div>
+              <div class="cv-detail">CORDIC architecture design for hyperbolic functions with low-complexity Taylor series approximation. Published in IEEE TVLSI 2023.</div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">May – Jul 2018</div>
+            <div class="cv-content">
+              <div class="cv-title">Research Intern</div>
+              <div class="cv-org">IIT Bombay</div>
+              <div class="cv-detail">Image processing for automated fish seed counting, applying computer vision techniques to agricultural/aquaculture problems.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Publications -->
+        <div class="cv-section">
+          <div class="cv-section-heading">Selected Publications</div>
+          <div class="cv-row">
+            <div class="cv-date">ISPASS 2026</div>
+            <div class="cv-content">
+              <div class="cv-title">HARMONI: Hierarchical ARchitecture MOdeling for LLMs with Near/In Memory Computing</div>
+              <div class="cv-detail">Khyati Kiyawat, Yasas Seneviratne, Zhenxing Fan, Morteza Baradaran, Kevin Skadron</div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">arXiv 2025</div>
+            <div class="cv-content">
+              <div class="cv-title">Sangam: A Chiplet-Based DRAM-PIM Accelerator with CXL Integration for LLM Inferencing</div>
+              <div class="cv-detail">Khyati Kiyawat, Zhenxing Fan, Yasas Seneviratne, Morteza Baradaran, Akhil Shekar, Zihan Xia, Mingu Kang, Kevin Skadron</div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">ACM TACO 2025</div>
+            <div class="cv-content">
+              <div class="cv-title">Membrane: Accelerating Database Analytics with DRAM-Based PIM Filtering and Schema Denormalization</div>
+              <div class="cv-detail">Akhil Shekar, Kevin Gaffney, Martin Prammer, Khyati Kiyawat, and others</div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">IISWC 2024</div>
+            <div class="cv-content">
+              <div class="cv-title">Architectural Modeling and Benchmarking for Digital DRAM PIM</div>
+              <div class="cv-detail">F. Siddique, D. Guo, Z. Fan, M. Gholamrezaei, M. Baradaran, Khyati Kiyawat, and others</div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">IEEE TVLSI 2023</div>
+            <div class="cv-content">
+              <div class="cv-title">An Efficient Scaling-Free Folded Hyperbolic CORDIC Design Using a Novel Low-Complexity Power-of-2 Taylor Series Approximation</div>
+              <div class="cv-detail">A. Verma, K. Kiyawat, B. P. Das, P. K. Meher</div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">ISVLSI 2020</div>
+            <div class="cv-content">
+              <div class="cv-title">Real-time Minimum Energy Point Tracking Using a Predetermined Optimal Voltage Setting Strategy</div>
+              <div class="cv-detail">K. Kiyawat, Y. Masuda, J. Shiomi, T. Ishihara</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Awards -->
+        <div class="cv-section">
+          <div class="cv-section-heading">Awards &amp; Fellowships</div>
+          <div class="cv-row">
+            <div class="cv-date">2022</div>
+            <div class="cv-content">
+              <div class="cv-title">UVA Engineering Distinguished Fellowship</div>
+              <div class="cv-org">University of Virginia</div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">2023</div>
+            <div class="cv-content">
+              <div class="cv-title">CRA-WP Grad Cohort Workshop</div>
+              <div class="cv-org">Computing Research Association — Women</div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">2020–21</div>
+            <div class="cv-content">
+              <div class="cv-title">RISC-V Soft CPU Challenge Semi-finalist</div>
+              <div class="cv-org">RISC-V International</div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">2018, 2019</div>
+            <div class="cv-content">
+              <div class="cv-title">Honda Y-E-S Award &amp; Y-E-S Plus Scholarship</div>
+              <div class="cv-org">Honda Foundation · National Award</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service -->
+        <div class="cv-section">
+          <div class="cv-section-heading">Professional Service</div>
+          <div class="cv-row">
+            <div class="cv-date">2024, 2025</div>
+            <div class="cv-content">
+              <div class="cv-title">Artifact Evaluation Committee</div>
+              <div class="cv-org">ISCA 2024 &amp; ISCA 2025</div>
+            </div>
+          </div>
+          <div class="cv-row">
+            <div class="cv-date">2025</div>
+            <div class="cv-content">
+              <div class="cv-title">Steering Committee Member</div>
+              <div class="cv-org">CASA (Computer Architecture Student Association)</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span class="footer-text">© 2026 Khyati Kiyawat · khyatikiyawat.github.io</span>
+  <span class="footer-text">Computer Architecture · UVA · she/her</span>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
